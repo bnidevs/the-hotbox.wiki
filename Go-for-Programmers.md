@@ -1,4 +1,10 @@
-Go for programmers experienced with Python and C++
+This page serves as a quick introduction to Go. Intended for programmers
+experienced with Python and C++, it is meant to help speed up onboarding people
+for the backend, but this may not serve as a complete reference compared to
+[official Go documentation](https://golang.org/doc/effective_go.html) and
+[Go by Example](https://gobyexample.com/). As such, it would be best to also
+look at those and the other resources in the technology journal.
+
 ## Variables
 
 `var a <type> = <value>` (zero-valued if value is not included)  

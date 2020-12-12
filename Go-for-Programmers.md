@@ -1,4 +1,4 @@
-# Go for programmers experienced with Python and C++
+Go for programmers experienced with Python and C++
 ## Variables
 
 `var a <type> = <value>` (zero-valued if value is not included)  

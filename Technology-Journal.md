@@ -33,3 +33,17 @@ in Go with this, many of the functions in these modules share similarities with 
 GoCV since the latter is based on the former. Thus, this is an ideal source to consult if
 GoCV's GoDoc seems lacking in some places.
 https://docs.opencv.org/master/
+
+* W3Schools<br>
+This site proves especially helpful when working on HTML and CSS for the front end;
+linked are the two pages pertinent to them. It can provide a quick reference if one needs
+help working on the frontend, and it can help with working on block and inline elements,
+style sheets, and JavaScript integration.
+https://www.w3schools.com/html/default.asp
+https://www.w3schools.com/css/default.asp
+
+* Codecademy<br>
+This guide helps with learning JavaScript, which is essential for working on the front
+end. It can help with using functions, variables, and listeners, which can be linked to
+different objects created on the page such as buttons.
+https://www.codecademy.com/learn/introduction-to-javascript

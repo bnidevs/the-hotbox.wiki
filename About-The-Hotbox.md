@@ -3,6 +3,6 @@ audio) clips uploaded by the user so they can download a version with different 
 
 ## Stack
 
-Frontend: HTML, CSS, React
-Backend: Go, OpenCV
-Deployment: AWS (Lambda, S3, CloudFront, Route 53, CloudWatch)
+Frontend: HTML, CSS, React<br>
+Backend: Go, OpenCV<br>
+Deployment: AWS (Lambda, S3, CloudFront, Route 53, CloudWatch)<br>
